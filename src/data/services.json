@@ -1,0 +1,35 @@
+{
+    "services": [
+      {
+        "icon": "img/services/smile-1.png",
+        "title": "Smile Care",
+        "description": "Keep your smile bright and healthy with expert cleaning and whitening treatments designed for confidence and care.",
+        "border_class": "border-primary"
+      },
+      {
+        "icon": "img/services/dental-implant.png",
+        "title": "Dental Implants",
+        "description": "Restore missing teeth with durable, natural-looking implants for long-lasting function and aesthetics.",
+        "border_class": "border-success"
+      },
+      {
+        "icon": "img/services/Orthodontics.png",
+        "title": "Orthodontics",
+        "description": "Achieve perfect teeth alignment with braces or clear aligners tailored to patients of all ages.",
+        "border_class": "border-warning"
+      },
+      {
+        "icon": "img/services/Pediatric_Dentistry.png",
+        "title": "Pediatric Dentistry",
+        "description": "Gentle dental care made fun and comfortable for children, ensuring lifelong oral health habits.",
+        "border_class": "border-info"
+      },
+      {
+        "icon": "img/services/Cosmetic_Dentistry.png",
+        "title": "Cosmetic Dentistry",
+        "description": "Enhance your smile with veneers, bonding, and smile design treatments for a confident look.",
+        "border_class": "border-danger"
+      }
+    ]
+  }
+
